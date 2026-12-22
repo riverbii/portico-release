@@ -49,7 +49,7 @@ Whisky is archived/unmaintained. Portico is built for Apple Silicon Mac users wh
 
 Portico gives back fixes discovered during macOS Wine engineering directly upstream:
 
-- **Winetricks PR #2544** (13 localized CJK font registry mappings for `fakechinese`): https://github.com/Winetricks/winetricks/pull/2544
+- **Winetricks PR #2544 (Merged into master)** (fixes 9-year-old issue #462 with 13 localized CJK font registry mappings for `fakechinese`): https://github.com/Winetricks/winetricks/pull/2544
 - **WineHQ Bug #60881** (macOS `Microsoft Sans Serif.ttf` GDI+ tofu root cause & minimal repro): https://bugs.winehq.org/show_bug.cgi?id=60881
 - **MIT Steam Black-Screen Proxy (`steam-wine-webhelper-fix`)**: https://github.com/riverbii/steam-wine-webhelper-fix
 - **MIT Wine CJK Font Probe (`wine-cjk-fontprobe`)**: https://github.com/riverbii/wine-cjk-fontprobe
